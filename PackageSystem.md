@@ -18,7 +18,7 @@ This page has the goal to collect ideas about the architecture and specific func
  src.tar.gz (compressed source directory: <vendor>/ as the top-level directory)
  package.xml (core package file; specifies package information, requirements, installation and configuration steps)
 ```
-Each package is then compressed into a file named <vendor>_<packageIdentifier>_<version>.tar.gz which can be used to install or update the package with the package system.
+Each package is then compressed into a file named ``<vendor>_<packageIdentifier>_<version>.tar.gz`` which can be used to install or update the package with the package system.
 
 # Package Installation
 
