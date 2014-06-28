@@ -22,18 +22,34 @@ Each package is then compressed into a file named ``<vendor>_<packageIdentifier>
 
 # Package Installation
 
+## Installation steps
+
 In the following you will see the steps for the installation, starting with downloading the package file.
 
 1. Download the package archive (website of creator, package server)
   1. Download it *manually* in the browser, via SSH, FTP, whatever
   2. Download it *automatically* via the ACP
-2. Requirements check (in the ACP-variant this happens already preliminary prior to downloading)
+2. Package requirements check (in the ACP-variant this happens already preliminary prior to downloading)
 3. Optional packages offer (packages can offer recommended/optional packages, here you can select them for installation)
-4. Custom Before Installation step (each package can provide important information prior to installation, a license does NOT belong here)
-5. Performing the installation steps defined in package.xml (in that order!!)
-6. Persisting installed package in database
-7. Fire successful installation event
-8. Performing the configuration steps defined in package.xml (in that order!!) 
-9. Fire configuration finished event
-10. Repeat 5.-9. for all in step 3 selected additional packages
-11. Finish installation and show success message to admin
+4. System requirements check (writing permission, database access, etc.)
+5. Custom Before Installation step (each package can provide important information prior to installation, a license does NOT belong here)
+6. Performing the installation steps defined in package.xml (in that order!!)
+7. Persisting installed package in database
+8. Fire successful installation event
+9. Performing the configuration steps defined in package.xml (in that order!!) 
+10. Fire configuration finished event
+11. Repeat 5.-9. for all in step 3 selected additional packages
+12. Finish installation and show success message to admin
+13. Optional: Rate installation experience and give your opinion (will be used to improve the product)
+
+## Technical structure of installation process
+
+The installation process contains several areas. The first area contains predefined forms and pages before the actual installation. Up next is a phase in which the actual package is installed based upon the instructions given in a package.xml. Last is a phase which shows predefined forms and pages again.
+
+The middle phase is the interesting phase right now, because of it's modular and dynamic structure. Each of the installation or configuration steps implements exactly one functionality and is independent of any other step. The whole package of course needs multiple steps (most likely) but the steps themselves can usually be swapped around in the order without a functional effect (there might be a performance impact though).
+
+There is one exception: The configuration steps are executed always after the installation steps and can be repeated afterwards (if an error happens after successful installation event). These steps can rely on the installation steps as a total (not one specific though). While the installation steps are generic and available for every package, the configuration steps are entirely package-driven. This has the simple reason that only the package knows, what has to be configured from the start up. The always available options for configuration after installation are seperate from this.
+
+A typical example for a configuration step would be a form to enter the credentials (no password, just access key) for the package server of commercial applications (to access updates from within ACP). Since commercial applications are access-restricted (not everyone can download them, only buyers can), they can't lie on the official package server provided with the web platform itself (would be possible if there are additional user groups for this and upon purchase users are transferred into the group -> too much overhead).
+
+You have already noticed that the installation is dynamic and modular. To handle the installation there is an installation manager that supervises the process and builds the tree. Each installation step forms a node in the installation tree. The nodes are processed from top to bottom and left to right in the tree. There is no user interaction during the installation process (installation steps that is). 
