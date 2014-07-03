@@ -32,7 +32,7 @@ Now that we know where to find events, we will go into how to use them. This doe
 You can use the PHP events for mere execution points of your functionality (e.g. do A when B happens) or for specific additions to the functionality providing the event. In the case of a form you could add a form field. This includes several things:
 
 * creating template with field
-* using template event (defined in templateEvents.xml in meta directory of package)
+* using template event (defined in templateListeners.xml in meta directory of package)
 * adding code to validate the input (includes reading the parameters and throwing an exception if input invalid)
 * saving the input
 * assigning the input to the template (ensures that input is not lost on validation exception and is required anyway in an edit form)
