@@ -12,6 +12,7 @@ This page has the goal to collect ideas about the architecture and specific func
      objectTypeDefinitions.xml (contains object type definitions)
      eventListeners.xml (contains information about the used events)
      events.xml (contains information about the provided events)
+     templateListeners.xml (contains information about the used template blocks) 
      options.xml (contains information about the provided options)
      usagePolicy.xml (contains information about usage restrictions (only for one project at a time, etc.))
      pip.xml (contains information about package installation plugins)
