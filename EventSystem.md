@@ -13,26 +13,13 @@ This leads to these placements:
 * before form validation
 * after form validation
 
-Sometimes you want to add additional fields to a form. For this you have to modify the template, or not? No you don't have to modify it. But this goal is not easy to achieve either. Twig allows extending a template but what if two plugins are loaded at the same time that both add fields in the same form? How does that work?
-The answer is straightforward: template events. These events allow for the inclusion of templates at certain places and are integrated with Twig and therefore easy to use. All you need to provide is a block at the appropriate position.
-
-The linking between plugin templates and this block is done by database relations which are used for compiling Twig templates.
-
-For templates follow this placement guide:
-* block at the end of each form
-* block at the end of each structural list (e.g. menu)
-* block for the information area
-* block for javascript loading area
-* block for javascript initialization area
-
 ### General Usage
 
 Now that we know where to find events, we will go into how to use them. This does not mean the technical usage but the semantic usage. It also explains when alternative solutions are at hand. 
 
 You can use the PHP events for mere execution points of your functionality (e.g. do A when B happens) or for specific additions to the functionality providing the event. In the case of a form you could add a form field. This includes several things:
 
-* creating template with field
-* using template event (defined in templateListeners.xml in meta directory of package)
+* add the field by using the form builder provided by the event object
 * adding code to validate the input (includes reading the parameters and throwing an exception if input invalid)
 * saving the input
 * assigning the input to the template (ensures that input is not lost on validation exception and is required anyway in an edit form)
