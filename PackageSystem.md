@@ -43,6 +43,14 @@ In the following you will see the steps for the installation, starting with down
 12. Finish installation and show success message to admin
 13. Optional: Rate installation experience and give your opinion (will be used to improve the product)
 
+## Dependency management
+
+Each package defines it's package requirements in it's package.xml file. This information is used during the installation process to show the requirements to the user. Under the hood however, each package consists of at least one bundle which contain the source code. These bundles can be easily managed by Composer and there is no reason to not use Composer.
+
+To make Composer usage easy, all packages on the official package server will be indexed for Composer. That way additional non-package requirements can easily be added to a composer.json which is then used to install all necessary code. 
+
+By using Composer for managing the bundles in the background, the package system itself stays relative clean and straightforward. It is however open for confirmation, if this technique would actually work.
+
 ## Technical structure of installation process
 
 The installation process contains several areas. The first area contains predefined forms and pages before the actual installation. Up next is a phase in which the actual package is installed based upon the instructions given in a package.xml. Last is a phase which shows predefined forms and pages again.
