@@ -5,7 +5,8 @@ Each bundle is structured in three areas (Contents, Feature list and Interfaces)
 The following is subject to change until a bundle is marked final for the scope of this draft.
 
 # Core Bundle
-## Contents: The Core bundle contains all core elements of the platform.
+## Contents
+The Core bundle contains all core elements of the platform.
 
 ## Feature list
 * javascript dependency management
@@ -54,7 +55,8 @@ The following is subject to change until a bundle is marked final for the scope 
 * every API that is offered by this bundle
 
 # Content Bundle
-## Contents: This bundle implements content behaviour, includes a WYSIWYG editor (Redactor), provides standardized API to CRUD contents and associate them with third elements. It makes use of the Core object type system to distinguish different kinds of contents.
+## Contents
+This bundle implements content behaviour, includes a WYSIWYG editor (Redactor), provides standardized API to CRUD contents and associate them with third elements. It makes use of the Core object type system to distinguish different kinds of contents.
 
 It organizes the caching of said contents in a very performant way.
 
@@ -78,7 +80,8 @@ It organizes the caching of said contents in a very performant way.
 * API for CRUD* content operations (includes versioning, ...)
 
 # Language bundle
-## Contents: This bundle implements internationalization support, effectively allowing the creation of multilingual contents. It uses the object type system to associate objects with languages (can be used for contents but also for other things).
+## Contents
+This bundle implements internationalization support, effectively allowing the creation of multilingual contents. It uses the object type system to associate objects with languages (can be used for contents but also for other things).
 The bundle supports both the one language per object philosophy (useful for conversations, threads) and the multiple languages per object philosophy (useful for CMS articles).
 
 ## Feature list 
@@ -94,7 +97,8 @@ The bundle supports both the one language per object philosophy (useful for conv
 
 # Media bundle
 
-## Contents: This bundle implements media functionality. It provides media provider and an API to add more providers. Each provider (e.g. YouTube) has it's own syntax for source URLs. Furthermore the bundle understands oembed, which is an open standard for media embedding. 
+## Contents
+This bundle implements media functionality. It provides media provider and an API to add more providers. Each provider (e.g. YouTube) has it's own syntax for source URLs. Furthermore the bundle understands oembed, which is an open standard for media embedding. 
 
 ## Feature list
 * media provider (oembed and simple share link)
