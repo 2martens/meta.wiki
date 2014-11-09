@@ -48,11 +48,29 @@ The Core bundle contains all core elements of the platform.
     * API to check feature type (of package/bundle)
 * ACP
     * Bootstrap-based layout
+    * FontAwesome
     * user-friendly menu structure
     * access to Core bundle functionality
-
+* style system
+    * LESS compiler (lessc.inc.php)
+    * compiler
+        * style variables are added prior to each compile process
+        * mixins are added prior to each compile process
+    * provides API to retrieve stylesheet of given style
+    * support for CDNs
+        * configure a CDN and the link to the stylesheet is changed
+    * FontAwesome for icons
+        * semantic css classes for icons
+    * default semantic css classes based on Bootstrap
+    * provides default style that uses default Bootstrap colors
+    * each style provides a layout HTML that is inserted into a layout.twig
+        * this layout HTML has to contain specific blocks (each empty)
+        * it can contain additional blocks (must be documented to allow
+          usage by others)
 ## Interfaces
 * every API that is offered by this bundle
+* package installation plugins for various systems
+
 
 # Content Bundle
 ## Contents
@@ -106,3 +124,19 @@ This bundle implements media functionality. It provides media provider and an AP
 ## Interfaces
 * package installation plugin to add new media providers
 * API to retrieve HTML for given share link/HTML5 include link
+
+# Upload bundle
+
+## Contents
+This bundle implements upload functionality. This functionality includes the upload, storage, removal and referencing of (uploaded) files.
+
+## Feature list
+* API to upload, store, remove files
+* support for "parent" structure (can be used to assign an upload to a content)
+* API to assign uploads to users/groups
+
+## Interfaces
+* API to retrieve file contents and links
+* API to get all files which are associated with a given object
+* group rights
+* template with all required components for upload
