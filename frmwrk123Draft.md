@@ -67,6 +67,7 @@ The Core bundle contains all core elements of the platform.
         * this layout HTML has to contain specific blocks (each empty)
         * it can contain additional blocks (must be documented to allow
           usage by others)
+
 ## Interfaces
 * every API that is offered by this bundle
 * package installation plugins for various systems
