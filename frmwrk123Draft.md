@@ -36,6 +36,7 @@ The Core bundle contains all core elements of the platform.
     * API to CRUD groups and users
     * password hashing
     * API for credentials validation
+    * API to add custom registration fields
 * search system
     * API to CRUD search provider
     * API to CRUD search algorithms
@@ -67,11 +68,16 @@ The Core bundle contains all core elements of the platform.
         * this layout HTML has to contain specific blocks (each empty)
         * it can contain additional blocks (must be documented to allow
           usage by others)
+* cronjob system
+    * provides API for adding/updating/deleting cronjobs
+    * provides API for calling cronjobs
+        * Console command
+        * service
+    * provides API for (de-)activating cronjobs
 
 ## Interfaces
 * every API that is offered by this bundle
 * package installation plugins for various systems
-
 
 # Content Bundle
 ## Contents
@@ -141,3 +147,88 @@ This bundle implements upload functionality. This functionality includes the upl
 * API to get all files which are associated with a given object
 * group rights
 * template with all required components for upload
+
+# Mail bundle
+
+## Contents
+This bundle provides API to send emails to a set of recipients. They can be given explicitly by username and/or indirect by group ID. The bundle uses the swiftmailer for the mail sending. Furthermore it supports the double-opt-in mechanism with all implied requirements (storage of confirmation, etc).
+
+## Feature list
+* API to send mails
+* API to send confirmation mails (double-opt-in compliant)
+* API to log mails to more than a few recipients (make misuse of mass mailing discoverable)
+
+## Interfaces
+* option in the ACP to configure threshold for mass mailing (min amount of recipients)
+* group options
+
+# Frontend Essentials bundle
+
+## Contents
+This bundle provides frontend access to Core functionality (e.g. login, registration). It requires only the Core bundle. 
+
+## Feature list
+* templates for login, registration, member list, search (standalone pages)
+* templates that can be included in others
+    * JS login/registration initiation
+    * JS search
+* template for menus
+* controller for such templates (including routes)
+
+## Interfaces
+* the templates can be embedded if needed
+* the registration template provides blocks to add new registration elements
+* group options
+
+# Community bundle
+
+## Contents
+This bundle provides community-related features. It requires the Core bundle, the Upload bundle and the Mail bundle.
+
+## Feature list
+* user profile
+    * avatar
+    * signature
+* UCP
+    * privacy settings
+        * by default on most restrictive
+    * group management
+        * ability to join/leave an open group
+        * ability to moderate a moderated group (you are moderator)
+
+* API for group joining conditions
+* API for activity measurement
+* API to CRUD activity providers
+* group joining conditions
+    * time
+    * email confirmation (e.g newsletter group)
+    * activity
+* more group types
+    * open and moderated
+    * closed and moderated
+* notification support
+    * provides API for triggering notifications
+    * interfaces with UCP settings to allow users to set up their notification settings
+    * uses Mail bundle for email notifications
+    * provides API to retrieve notifications for user
+    * clear disclaimer that the acceptance of mail notifications will lead to mails to the user email address
+* moderation support
+    * API to CRUD moderation task providers
+        * uses object type API to support various kinds of tasks (e.g comment approval)
+    * moderation queue
+        * API to register queue ideologies
+            * provided: priority queue (items with more reports will end up higher)
+        * API to CRUD filters
+            * provided; only show tasks for areas in which moderator is responsible
+    * logging of moderation actions (using monolog)
+
+## Interfaces
+* templates for user profile, UCP and ACP stuff
+* template blocks to extend the templates
+* package installation plugins for group joining conditions, activity providers, moderation task providers, queue ideologies, queue filters
+* group options
+
+
+# Poll bundle (TODO)
+# Conversation bundle (TODO)
+# Sanction bundle (TODO)
