@@ -208,6 +208,7 @@ This bundle provides community-related features. It requires the Core bundle, th
     * closed and moderated
 * notification support
     * provides API for triggering notifications
+    * API to CRUD notification providers
     * interfaces with UCP settings to allow users to set up their notification settings
     * uses Mail bundle for email notifications
     * provides API to retrieve notifications for user
@@ -225,10 +226,74 @@ This bundle provides community-related features. It requires the Core bundle, th
 ## Interfaces
 * templates for user profile, UCP and ACP stuff
 * template blocks to extend the templates
-* package installation plugins for group joining conditions, activity providers, moderation task providers, queue ideologies, queue filters
+* package installation plugins for group joining conditions, activity providers, moderation task providers, queue ideologies, queue filters, notification providers
 * group options
 
 
-# Poll bundle (TODO)
-# Conversation bundle (TODO)
-# Sanction bundle (TODO)
+# Poll bundle
+
+## Contents
+This bundle provides poll functionality that goes beyond the ordinary forum multiple-choice. The "normal" community poll can be realized with this bundle but if offers far more. For example intervals are supported (give a number between a and b).
+The bundle requires the Core bundle and integrates with the WYSIWYG editor of the Content bundle, if installed.
+ 
+## Feature list
+* API to CRUD polls
+* API to evaluate poll results
+    * each question type evaluates questions of it's type
+* API to CRUD question types (e.g. multiple-choice, interval)
+* provided:
+    * single-choice
+    * multiple-choice
+    * slider/interval
+    * free integer
+* API to build polls
+
+## Interfaces
+* group rights
+* package installation plugin for question types
+
+# Conversation bundle
+
+## Contents
+This bundle implements the conversation system. It requires the Core and Community bundle.
+
+## Feature list
+* API to CRUD conversations
+* API to CRUD conversation entries
+* API to change conversation participants
+* UCP settings for notification settings
+
+## Interfaces
+* group rightd
+* use package installation plugin to provide notification provider
+
+# Sanction bundle
+
+## Contents
+This bundle implements various sanction principles. It requires the Core and Community bundle.
+
+## Feature list
+* API to CRUD sanction types
+* provided
+    * timed ban (user can't login)
+    * permanent ban (can be revoked manually)
+    * no signature (timed)
+    * no new user groups (timed)
+* each sanction type can be configured to be automatically+manually or manually-only
+    * if automatically+manually: number of bad points required
+* API to trigger apply sanction/warning to user
+    * bad points responsible for sanction are marked for removal after sanction
+    * they will be removed if sanction is lifted (manually or after time period) and no new sanctioned offense happened
+* API to CRUD warning types
+* API to change bad point account of user
+    * each change requires a reason that is saved
+    * notification for user is triggered after such change
+        * who approved it
+        * what is the reason
+        * link to object in question
+* API to retrieve bad points of user
+
+## Interfaces
+* group rights
+* integrates with MCP and ACP
+* package installation plugins for sanction types, warning types
