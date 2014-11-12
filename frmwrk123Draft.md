@@ -1,6 +1,6 @@
 This draft covers all feature levels and forms a sensible cluster of bundles. All bundles will use ROLE_* for rights. Since the user and group system is part of the Core, every other bundle can use those extended rights.
 
-Each bundle is structured in three areas (Contents, Feature list and Interfaces). The contents area describes in natural language, what this bundle and what it includes. The feature list, well, lists all the features and finally the interfaces section contains all the ways in which the bundle interfaces with other bundles (e.g package installation plugins, an offered API).
+Each bundle is structured in three areas (Contents, Feature list and Interfaces). The contents area describes in natural language, what this bundle is and what it includes. The feature list, well, lists all the features and finally the interfaces section contains all the ways in which the bundle interfaces with other bundles (e.g package installation plugins, an offered API).
 
 The following is subject to change until a bundle is marked final for the scope of this draft.
 
