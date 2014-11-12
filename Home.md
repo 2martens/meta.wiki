@@ -18,5 +18,6 @@ In the end the architecture we define here, will power the web platform.
 * [[package system|PackageSystem]]
 * [[event system|EventSystem]]
 * [[bundle inheritance|BundleInheritance]]
+* [[database abstraction|DatabaseAbstraction]]
 
 The results of the API pages are regularly reviewed and consensual parts are moved to the API.md file.
