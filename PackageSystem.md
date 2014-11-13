@@ -3,8 +3,10 @@
 This page has the goal to collect ideas about the architecture and specific functionality of the package system. In specific it is important to know how a package is structured (e.g. XML files, source files) and how such a package is installed.
 
 # Package Structure
+Each package is a bundle with a collection of xml files for package information.
+
 ```
-./
+./<vendor>/<bundle>/
  meta/ (configuration files for installation; only used files)
      database.xml (contains information about the entities and their properties)
      groupOptions.xml (contains information about the used group options, including ROLE_* mappings)
@@ -16,18 +18,20 @@ This page has the goal to collect ideas about the architecture and specific func
      options.xml (contains information about the provided options)
      usagePolicy.xml (contains information about usage restrictions (only for one project at a time, etc.))
      pip.xml (contains information about package installation plugins)
- src.tar.gz (compressed source directory: <vendor>/ as the top-level directory)
- package.xml (core package file; specifies package information, requirements, installation and configuration steps)
+     package.xml (core package file; specifies package information, requirements, installation and configuration steps)
+ <namespace>/.. (contains the source files)
 ```
-Each package is then compressed into a file named ``<vendor>_<packageIdentifier>_<version>.tar.gz`` which can be used to install or update the package with the package system.
+Each package is downloaded via Composer.
 
 # Package Installation
 
 ## Installation steps
 
-In the following you will see the steps for the installation, starting with downloading the package file.
+### User
 
-1. Download the package archive (website of creator, package server)
+In the following you will see the steps for the installation, starting with downloading the package (user perspective).
+
+1. Download the package (website of creator, package server)
   1. Download it *manually* in the browser, via SSH, FTP, whatever
   2. Download it *automatically* via the ACP
 2. Package requirements check (in the ACP-variant this happens already preliminary prior to downloading)
@@ -43,17 +47,28 @@ In the following you will see the steps for the installation, starting with down
 12. Finish installation and show success message to admin
 13. Optional: Rate installation experience and give your opinion (will be used to improve the product)
 
+### Technical
+
+1. Download the bundle
+2. Install bundle with selected options
+3. Call package installation script
+4. Executing the package installation plugins
+5. Finish the installation
+6. Start configuration
+7. Perform configuration steps
+8. Finish configuration
+
 ## Dependency management
 
-Each package defines it's package requirements in it's package.xml file. This information is used during the installation process to show the requirements to the user. Under the hood however, each package consists of at least one bundle which contain the source code. These bundles can be easily managed by Composer and there is no reason to not use Composer.
+Each package defines it's package requirements in it's package.xml file. This information is used during the installation process to show the requirements to the user. Under the hood however, each package is a bundle which contains the source code. These bundles can be easily managed by Composer and there is no reason to not use Composer.
 
-To make Composer usage easy, all packages on the official package server will be indexed for Composer. That way additional non-package requirements can easily be added to a composer.json which is then used to install all necessary code. 
+To make Composer usage easy, all packages of the web platform will be submitted to Packagist.
 
 By using Composer for managing the bundles in the background, the package system itself stays relative clean and straightforward. It is however open for confirmation, if this technique would actually work.
 
 ## Technical structure of installation process
 
-The installation process contains several areas. The first area contains predefined forms and pages before the actual installation. Up next is a phase in which the actual package is installed based upon the instructions given in a package.xml. Last is a phase which shows predefined forms and pages again.
+The installation process contains several areas. The first area contains predefined forms and pages before the actual installation. Next is the installation via Composer which is followed by a phase in which the package installation plugins are executed. Last is a phase which shows predefined forms and pages again.
 
 The middle phase is the interesting phase right now, because of it's modular and dynamic structure. Each of the installation or configuration steps implements exactly one functionality and is independent of any other step. The whole package of course needs multiple steps (most likely) but the steps themselves can usually be swapped around in the order without a functional effect (there might be a performance impact though).
 
