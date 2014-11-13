@@ -26,7 +26,7 @@ You can use the PHP events for mere execution points of your functionality (e.g.
 
 All the PHP code is assigned to different events, so it is perfectly viable to have one plugin being stretched over multiple events in one class or even multiple classes. 
 
-In some circumstances the event system falls short. That's when the promised alternative solutions come in. Such examples are the top menu or menus in general, the registration process or the search system. All these examples have in common that they are cross-package and cross-feature and therefore specific events in specific classes won't work. In these cases there will be one unit (small chunk of functionality, could be one or more classes) that manages the systems and incorporates all qualified output. Output can be registered by a package during package installation (each such system offers a package installatin plugin).
+In some circumstances the event system falls short. That's when the promised alternative solutions come in. Such examples are the top menu or menus in general, the registration process or the search system. All these examples have in common that they are cross-package and cross-feature and therefore specific events in specific classes won't work. In these cases there will be one unit (small chunk of functionality, could be one or more classes) that manages the systems and incorporates all qualified output. Output can be registered by a package during package installation (each such system offers a package installation plugin).
 
 ### Bringing it to life
 
