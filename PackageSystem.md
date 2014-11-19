@@ -2,6 +2,9 @@
 
 This page has the goal to collect ideas about the architecture and specific functionality of the package system. In specific it is important to know how a package is structured (e.g. XML files, source files) and how such a package is installed.
 
+IMPORTANT:
+Since the actual installation process doesn't have to be locked down early on, it will be left open until a proof of concept can be provided. To finally judge about the final implementation, more intimate knowledge of Symfony, Composer and databases are at hand. 
+
 # Package Structure
 Each package is a bundle with a collection of xml files for package information.
 
