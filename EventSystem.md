@@ -4,7 +4,7 @@ The goal of this page is to determine the usage of the event system. This includ
 
 ### General placement of events
 
-Events allow the inclusion of new code in existing old code without modifying it. They can be used to add features (e.g. do something when a new user is registered) or to extend the existing functionality (modify a restricted set of variables). They are NOT to be used to redefine the execution and change the behaviour of the code that hosts the events. Therefore they are not allowed to change the state of the class/object (alter it's properties).
+Events allow the inclusion of new code in existing old code without modifying it. They can be used to add features (e.g. do something when a new user is registered) or to extend the existing functionality (modify a restricted set of variables). Another use-case is the explicit usage to gather content from various listeners in one place for unified processing. They are NOT to be used to redefine the execution and change the behaviour of the code that hosts the events. Therefore they are not allowed to change the state of the class/object (alter it's properties).
 
 This leads to these placements:
 * before changes of persistent data
@@ -12,6 +12,7 @@ This leads to these placements:
 * before showing a new page to the user
 * before form validation
 * after form validation
+* custom locations that have to be documented in the bundle's documentation
 
 ### General Usage
 
@@ -24,9 +25,7 @@ You can use the PHP events for mere execution points of your functionality (e.g.
 * saving the input
 * assigning the input to the template (ensures that input is not lost on validation exception and is required anyway in an edit form)
 
-All the PHP code is assigned to different events, so it is perfectly viable to have one plugin being stretched over multiple events in one class or even multiple classes. 
-
-In some circumstances the event system falls short. That's when the promised alternative solutions come in. Such examples are the top menu or menus in general, the registration process or the search system. All these examples have in common that they are cross-package and cross-feature and therefore specific events in specific classes won't work. In these cases there will be one unit (small chunk of functionality, could be one or more classes) that manages the systems and incorporates all qualified output. Output can be registered by a package during package installation (each such system offers a package installation plugin).
+All the PHP code is assigned to different events, so it is perfectly viable to have one plugin being stretched over multiple events in one class or even multiple classes.
 
 ### Bringing it to life
 
