@@ -29,8 +29,8 @@ In the following you will see the steps for the installation (user perspective).
 5. Performing the installation
 6. Fire successful installation event
 7. Finish installation and show success message to admin
-8a. Optional packages offer (packages can offer recommended/optional packages, here you can select them for installation)
-8b. Optional: Rate installation experience and give your opinion (will be used to improve the product)
+8. Optional packages offer (packages can offer recommended/optional packages, here you can select them for installation)
+9. Optional: Rate installation experience and give your opinion (will be used to improve the product)
 
 ### Technical
 
