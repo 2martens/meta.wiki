@@ -2,6 +2,8 @@
 
 This page has the goal to determine how the style system will work.
 
+IMPORTANT: The particular usage of different elements (controllers, templates, events, etc.) will be determined during early implementation to evaluate what works and what doesn't. Therefore this general idea will remain open until that time.
+
 # Layout
 
 Each style will provide a main layout with a minimum of required blocks. In each of those blocks will be a call to a service of the style system that gathers all template output for that particular block.
