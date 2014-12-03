@@ -16,11 +16,12 @@ The results of the API pages are regularly reviewed and consensual parts are mov
 There might be specific needs for a bundle, exceeding the Symfony full stack framework. In the following list you will find all the bundles. The 3rdParty dependencies are collected on their respective pages.
 
 * [[Core bundle|CoreBundle]]
+* [[Frontend Essentials bundle|FrontendEssentialsBundle]]
 * [[Content bundle|ContentBundle]]
 * [[Language bundle|LanguageBundle]]
 * [[Media bundle|MediaBundle]]
+* [[Upload bundle|UploadBundle]]
 * [[Mail bundle|MailBundle]]
-* [[Frontend Essentials bundle|FrontendEssentialsBundle]]
 * [[Community bundle|CommunityBundle]]
 * [[Poll bundle|PollBundle]]
 * [[Conversation bundle|ConversationBundle]]
