@@ -2,7 +2,7 @@ Thank you for your interest in contributing.
 
 Things you can do:
 
-#### Bundle definition
+# Bundle definition
 The bundle definition maps the clusters of the Functionality.md with bundles and determines their hierarchy and dependencies.
 
 * create your draft for one or multiple bundles including name, clusters and dependencies
@@ -13,7 +13,7 @@ You can see all existing drafts under the page [[BundleDrafts|BundleDrafts]].
 Regularly the drafts will be reviewed and consensual parts will be written into the Bundles.md, which means they are fixed. Therefore everyone is invited to vote on each draft, comment it and improve it with own suggestions.
 In the end the architecture we define here, will power the web platform.
 
-#### General API definition
+# General API definition
 * [[css classes|CSSClasses]]
 * [[package system|PackageSystem]]
 * [[event system|EventSystem]]
