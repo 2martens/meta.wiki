@@ -11,7 +11,7 @@ table for that goal.
 | doctrine/common | ~2.2 | prod |
 | psr/log | ~1.0 | prod |
 | doctrine/data-fixtures | ~1.0| dev |
-| doctrine/orm | ~2.4 |
+| doctrine/orm | ~2.4 | dev |
 | doctrine/mongodb-odm | dev-master | dev |
 | phpunit/phpunit | ~4.3 | dev |
 | squizlabs/php_codesniffer | ~2.0 | dev |
