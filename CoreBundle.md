@@ -8,7 +8,7 @@ The goal of this page is to collect the 3rdParty dependencies of the Core Bundle
 | ---------------- | -------------- | ----------- |
 | symfony/symfony | ~2.6 | prod |
 | twig/twig | ~1.12 | prod |
-| php | >=5.4 | prod |
+| php | >=5.5 | prod |
 | doctrine/common | ~2.2 | prod |
 | psr/log | ~1.0 | prod |
 | doctrine/data-fixtures | ~1.0| dev |
