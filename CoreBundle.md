@@ -1,7 +1,8 @@
 **Cleared for editing**
 
-The goal of this page is to collect the 3rdParty dependencies of the Core Bundle. We will use a
-table for that goal.
+The goal of this page is to collect the 3rdParty dependencies of the Core Bundle and to define the public API. We will use a table for the dependencies.
+
+# Dependencies
 
 | Composer package | Version/Branch | Environment |
 | ---------------- | -------------- | ----------- |
@@ -17,4 +18,6 @@ table for that goal.
 | squizlabs/php_codesniffer | ~2.0 | dev |
 | phpmd/phpmd | ~2.1 | dev |
 
+
+# Public API
 
