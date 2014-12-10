@@ -33,3 +33,7 @@ The same pages are used to define the public API of each of the bundles, since t
 Should a bundle have JS requirements, the specific requirements have to be collected on the following page.
  
  [[JS requirements|JSRequirements]]
+ 
+# Utilized tools
+
+For the UML diagrams the free tool [UMLet](http://www.umlet.com/) was used.
