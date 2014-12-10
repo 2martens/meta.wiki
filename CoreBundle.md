@@ -31,6 +31,13 @@ whatsoever.
 | Class name | Description |
 | ---------- | ----------- |
 | User | User model |
-| Group | Group model |
+| UserService | Service for user-related stuff |
+| Role | Represents a Symfony role |
+| Field | Represents a key value pair with a certain type |
 | GroupOption | GroupOption model |
+| Collection | A collection of elements of a certain type |
+| Group | Group model |
 | GroupManager | Manages the groups and group options |
+| GroupService | Service for group-related stuff |
+| ACPUserController | Provides the user-related actions |
+| ACPGroupController | Provides the group-related actions |
