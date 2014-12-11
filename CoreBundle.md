@@ -26,6 +26,12 @@ Since the Core Bundle is rather huge, the definition will be split up into logic
 peaces that only communicate via public API without making any assumptions about the other end
 whatsoever.
 
+## ACP
+| Class name | Description |
+| ---------- | ----------- |
+| ACPDashboardController | Handles the ACP start page actions |
+
+
 ## User and group system
 
 | Class name | Description |
