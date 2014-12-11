@@ -12,6 +12,8 @@ The goal of this page is to collect the 3rdParty dependencies of the Core Bundle
 | doctrine/common | ~2.2 | prod |
 | psr/log | ~1.0 | prod |
 | friendsofsymfony/user-bundle | ~1.3 | prod |
+| sonata-project/block-bundle | ~2.2 | prod |
+| knplabs/knp-menu-bundle | ~2.0 | prod |
 | doctrine/data-fixtures | ~1.0| dev |
 | doctrine/orm | ~2.4 | dev |
 | doctrine/mongodb-odm | dev-master | dev |
@@ -30,6 +32,17 @@ whatsoever.
 | Class name | Description |
 | ---------- | ----------- |
 | ACPDashboardController | Handles the ACP start page actions |
+
+## Menu system
+
+| Class name | Description |
+| ---------- | ----------- |
+| Menu | Menu model |
+| MenuItem | MenuItem model |
+| MenuManager | Manages menus |
+| MenuBuilder | Builds menus |
+| MenuService | Service for menu-related stuff |
+| ACPMenuController | Handles the ACP menu actions |
 
 
 ## User and group system
