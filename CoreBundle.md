@@ -44,6 +44,14 @@ whatsoever.
 | MenuService | Service for menu-related stuff |
 | ACPMenuController | Handles the ACP menu actions |
 
+## Option Type system
+
+| Class name | Description |
+| ---------- | ----------- |
+| OptionType | OptionType model |
+| OptionTypeDefinition | OptionTypeDefinition model |
+| OptionTypeManager | Manages option types and definitions |
+| OptionTypeService | Service for option type related stuff |
 
 ## User and group system
 
