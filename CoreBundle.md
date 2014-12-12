@@ -53,6 +53,17 @@ whatsoever.
 | OptionTypeManager | Manages option types and definitions |
 | OptionTypeService | Service for option type related stuff |
 
+## Option system
+
+| Class name | Description |
+| ---------- | ----------- |
+| Field | Represents a key value pair with a certain type |
+| Option | Option model |
+| OptionManager | Manages options |
+| Collection | A collection of elements of a certain type |
+| OptionService | Service for option-related stuff |
+| ACPOptionController | Handles the ACP option actions
+
 ## User and group system
 
 | Class name | Description |
