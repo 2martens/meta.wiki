@@ -87,6 +87,7 @@ whatsoever.
 | Package | Package model |
 | PackageManager | Manages packages |
 | ComposerJSON | Represents a composer.json file |
+| Composer | Interface for composer commandline |
 | AppKernelFile | Represents the AppKernel file |
 | PackageService | Service for package-related stuff |
 | ACPPackageController | Handles the ACP package actions |
