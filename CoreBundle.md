@@ -79,3 +79,14 @@ whatsoever.
 | GroupService | Service for group-related stuff |
 | ACPUserController | Provides the user-related actions |
 | ACPGroupController | Provides the group-related actions |
+
+## Package system
+
+| Class name | Description |
+| ---------- | ----------- |
+| Package | Package model |
+| PackageManager | Manages packages |
+| ComposerJSON | Represents a composer.json file |
+| AppKernelFile | Represents the AppKernel file |
+| PackageService | Service for package-related stuff |
+| ACPPackageController | Handles the ACP package actions |
