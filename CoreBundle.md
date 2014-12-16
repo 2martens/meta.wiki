@@ -62,7 +62,7 @@ whatsoever.
 | OptionManager | Manages options |
 | Collection | A collection of elements of a certain type |
 | OptionService | Service for option-related stuff |
-| ACPOptionController | Handles the ACP option actions
+| ACPOptionController | Handles the ACP option actions |
 
 ## User and group system
 
