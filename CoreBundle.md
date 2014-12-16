@@ -77,8 +77,8 @@ whatsoever.
 | Group | Group model |
 | GroupManager | Manages the groups and group options |
 | GroupService | Service for group-related stuff |
-| ACPUserController | Provides the user-related actions |
-| ACPGroupController | Provides the group-related actions |
+| ACPUserController | Handles the user-related actions |
+| ACPGroupController | Handles the group-related actions |
 
 ## Package system
 
