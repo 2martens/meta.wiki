@@ -91,3 +91,13 @@ whatsoever.
 | AppKernelFile | Represents the AppKernel file |
 | PackageService | Service for package-related stuff |
 | ACPPackageController | Handles the ACP package actions |
+
+## Style system
+
+| Class name | Description |
+| ---------- | ----------- |
+| Style | Style model |
+| StyleManager | Manages styles |
+| StyleService | Service for style-related stuff |
+| StyleCompiler | Compiles a style |
+| StyleController | Handles the style-related actions |
