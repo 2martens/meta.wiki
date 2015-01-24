@@ -101,3 +101,14 @@ whatsoever.
 | StyleService | Service for style-related stuff |
 | StyleCompiler | Compiles a style |
 | StyleController | Handles the style-related actions |
+
+## Search system
+
+| Class name | Description |
+| ---------- | ----------- |
+| Search | Search model |
+| SearchManager | Manages searches |
+| SearchService | Service for search-related stuff |
+| SearchContext | Provides information about the context of the search |
+| Collection | A collection of elements of a certain type |
+| SearchProvider | Provides search functionality for a particular object type |
