@@ -122,3 +122,13 @@ whatsoever.
 | CronjobService | Service for cronjob-related stuff |
 | CronjobCommand | Cronjob console command |
 | ACPCronjobController | Handles the ACP cronjob actions |
+
+## Feature type system
+
+| Class name | Description |
+| ---------- | ----------- |
+| FeatureType | FeatureType model |
+| FeatureTypeManager | Manages feature types |
+| FeatureTypeService | Service for feature type related stuff |
+| ACPFeatureTypeController | Handles the ACP feature type actions |
+| FeatureTypeController | Handles the render requests from templates |
