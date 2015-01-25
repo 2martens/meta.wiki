@@ -112,3 +112,13 @@ whatsoever.
 | SearchContext | Provides information about the context of the search |
 | Collection | A collection of elements of a certain type |
 | SearchProvider | Provides search functionality for a particular object type |
+
+## Cronjob system
+
+| Class name | Description |
+| ---------- | ----------- |
+| Cronjob | Cronjob model |
+| CronjobManager | Manages cronjobs |
+| CronjobService | Service for cronjob-related stuff |
+| CronjobCommand | Cronjob console command |
+| ACPCronjobController | Handles the ACP cronjob actions |
