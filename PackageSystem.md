@@ -3,7 +3,7 @@
 This page has the goal to collect ideas about the architecture and specific functionality of the package system. In specific it is important to know how a package is structured (e.g. XML files, source files) and how such a package is installed.
 
 # Package Structure
-There is no classical package structure. A 'package' is basically just an entry in an XML file with some meta information including but not limited to composer-relevant info, description, author info, license.
+There is no classical package structure. A 'package' is basically just an entry in an XML file with some meta information including but not limited to composer-relevant info, description, license.
 
 The system gets this information with a monitored XML file that only contains tested and approved packages.
 
@@ -29,21 +29,41 @@ In the following you will see the steps for the installation (user perspective).
 8. Optional packages offer (packages can offer recommended/optional packages, here you can select them for installation)
 9. Optional: Rate installation experience and give your opinion (will be used to improve the product)
 
+Step 8 might not be implemented as it could require an own dependency management which will
+ be avoided.
+
 ### Technical
 
 1. Download the bundle
 2. Adding the bundle to the requirements of the virtual bundle
-2. Install bundle (composer)
-3. Adding the bundle to the AppKernel file
-3. Finish the installation
+3. Install bundle (composer)
+4. Adding the bundle to the plugin directory
+5. Finish the installation
 
 ## Dependency management
 
-Each package defines it's package requirements in it's package.xml file. This information is used during the installation process to show the requirements to the user. Under the hood however, each package is a bundle which contains the source code. These bundles can be easily managed by Composer and there is no reason to not use Composer.
+The system doesn't use it's own dependency management. Instead it will use Composer for that
+purpose.
+ 
+## Plugin directory
 
-To make Composer usage easy, all packages of the web platform will be submitted to Packagist.
+To circumvent the problematic alteration of the AppKernel file, it will be modified in the
+web-platform-edition to dynamically include additional bundles. For that purpose it will search
+through a plugin directory which contains an index file and various definition files that
+begin with a numeric index. The index file contains the highest not yet used integer and
+will be updated whenever a new bundle file is added into the directory.
 
-By using Composer for managing the bundles in the background, the package system itself stays relative clean and straightforward. It is however open for confirmation, if this technique would actually work.
+The integer from the index file is taken to form the new filename. It starts with the integer,
+followed by an underscore, followed by the Composer identifier of the bundle. The slash
+is translated to an underscore.
+
+The default contents of this plugin directory are the bundles that are shipped with the
+2martens Web Platform Edition and by default enabled.
+
+This way is the cleanest one to achieve our goals. The downside is that you MUST use the 
+2martens Web Platform Edition to use the automatic bundle registration. In the Symfony Standard
+Edition (with the Web Platform installed) you can install packages from ACP. but they won't be
+loaded upon the next request. You have to manually edit the AppKernel file to register them.
 
 ## Technical structure of installation process
 
