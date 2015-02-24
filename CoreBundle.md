@@ -15,7 +15,7 @@ The goal of this page is to collect the 3rdParty dependencies of the Core Bundle
 | sonata-project/block-bundle | ~2.2 | prod |
 | knplabs/knp-menu-bundle | ~2.0 | prod |
 | leafo/lessphp | dev-master | prod |
-| sensio/generator-bundle | dev-master | prod |
+| 2martens/composer-plugin | dev-master | prod |
 | doctrine/data-fixtures | ~1.0| dev |
 | doctrine/orm | ~2.4 | dev |
 | doctrine/mongodb-odm | dev-master | dev |
@@ -90,7 +90,6 @@ whatsoever.
 | PackageManager | Manages packages |
 | ComposerJSON | Represents a composer.json file |
 | Composer | Interface for composer commandline |
-| AppKernelFile | Represents the AppKernel file |
 | PackageService | Service for package-related stuff |
 | ACPPackageController | Handles the ACP package actions |
 
