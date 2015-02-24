@@ -15,6 +15,7 @@ The goal of this page is to collect the 3rdParty dependencies of the Core Bundle
 | sonata-project/block-bundle | ~2.2 | prod |
 | knplabs/knp-menu-bundle | ~2.0 | prod |
 | leafo/lessphp | dev-master | prod |
+| sensio/generator-bundle | dev-master | prod |
 | doctrine/data-fixtures | ~1.0| dev |
 | doctrine/orm | ~2.4 | dev |
 | doctrine/mongodb-odm | dev-master | dev |
