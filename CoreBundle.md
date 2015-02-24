@@ -6,7 +6,7 @@ The goal of this page is to collect the 3rdParty dependencies of the Core Bundle
 
 | Composer package | Version/Branch | Environment |
 | ---------------- | -------------- | ----------- |
-| symfony/symfony | ~2.6 | prod |
+| symfony/symfony | ~2.7 | prod |
 | twig/twig | ~1.12 | prod |
 | php | >=5.5 | prod |
 | doctrine/common | ~2.2 | prod |
