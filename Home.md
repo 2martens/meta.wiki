@@ -8,6 +8,7 @@ Things you can do:
 * [[event system|EventSystem]]
 * [[bundle inheritance|BundleInheritance]]
 * [[style system|StyleSystem]]
+* [[ACP|ACP]
 
 The results of the API pages are regularly reviewed and consensual parts are moved to the API.md file.
 
