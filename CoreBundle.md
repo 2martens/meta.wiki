@@ -40,10 +40,11 @@ whatsoever.
 | Class name | Description |
 | ---------- | ----------- |
 | Menu | Menu model |
-| MenuItem | MenuItem model |
 | MenuManager | Manages menus |
-| MenuBuilder | Builds menus |
+| MenuLocation | MenuLocation model |
+| MenuLocationManager | Manages menu locations |
 | MenuService | Service for menu-related stuff |
+| MenuController | Handles the frontend menu actions |
 | ACPMenuController | Handles the ACP menu actions |
 
 ## Option Type system
