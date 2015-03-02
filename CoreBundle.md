@@ -13,7 +13,6 @@ The goal of this page is to collect the 3rdParty dependencies of the Core Bundle
 | psr/log | ~1.0 | prod |
 | friendsofsymfony/user-bundle | ~1.3 | prod |
 | sonata-project/block-bundle | ~2.2 | prod |
-| knplabs/knp-menu-bundle | ~2.0 | prod |
 | leafo/lessphp | dev-master | prod |
 | 2martens/composer-plugin | dev-master | prod |
 | doctrine/data-fixtures | ~1.0| dev |
