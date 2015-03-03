@@ -81,6 +81,7 @@ whatsoever.
 | GroupService | Service for group-related stuff |
 | ACPUserController | Handles the user-related actions |
 | ACPGroupController | Handles the group-related actions |
+| GroupVoter | A Voter that allows if any of the user's groups allows it |
 
 ## Package system
 
