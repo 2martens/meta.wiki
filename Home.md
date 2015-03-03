@@ -9,6 +9,7 @@ Things you can do:
 * [[bundle inheritance|BundleInheritance]]
 * [[style system|StyleSystem]]
 * [[ACP|ACP]
+* [[user and group system|UserGroupSystem]]
 
 The results of the API pages are regularly reviewed and consensual parts are moved to the API.md file.
 
