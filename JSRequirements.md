@@ -6,4 +6,5 @@ library is included several times.
 
 | JavaScript library | version |
 | ------------------ | ------- |
-| jQuery | ~2.11 |
+| jQuery | ~2.1 |
+| Bootstrap | ~3.3 |
